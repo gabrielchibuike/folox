@@ -11,13 +11,13 @@ const Projects = () => {
       title: "Delight Collection",
       category: "Web Engineering",
       role: "Full-Stack Developer",
-      impact: "End-to-end storefront // Dynamic cart persistence",
+      // impact: "End-to-end storefront // Dynamic cart persistence",
       description:
         "A full-stack headless commerce application featuring dynamic shopping flows, state persistence, and responsive UI schemas.",
       longDescription:
         "Built with a modern stack, this full-stack storefront utilizes a React-based frontend decoupled from a REST API backend. It features dynamic cart state synchronization, search indexes, filtering matrices, and a custom checkout flow optimized for high-performance conversions.",
       technologies: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Vercel"],
-      github: "https://github.com",
+      github: "https://github.com/gabrielchibuike/Store-frontend",
       live: "https://store-frontend-sage-xi.vercel.app/",
       visualType: "delight",
     },
@@ -26,15 +26,29 @@ const Projects = () => {
       title: "Lex Legal Law Group",
       category: "Web Design",
       role: "Frontend UX Engineer",
-      impact: "Editorial grid layouts // Smooth micro-interactions",
+      // impact: "Editorial grid layouts // Smooth micro-interactions",
       description:
         "A premium, responsive corporate portal design with micro-interactions, editorial grid layouts, and smooth animations.",
       longDescription:
         "A custom bespoke web design built to represent high-end legal advisory groups. Features detailed practice areas, modern grid typography, responsive breakpoints, and custom CSS layouts optimized for professional visual storytelling.",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-      github: "https://github.com",
+      github: "https://github.com/gabrielchibuike/LexLegal-Law-Group",
       live: "https://lex-legal-law-group.vercel.app/",
       visualType: "lex",
+    },
+    {
+      id: 3,
+      title: "nlogs",
+      category: "Web Development",
+      role: "Frontend Developer",
+      description:
+        "A full-stack headless commerce application featuring dynamic shopping flows, state persistence, and responsive UI schemas.",
+      longDescription:
+        "Built with a modern stack, this full-stack storefront utilizes a React-based frontend decoupled from a REST API backend. It features dynamic cart state synchronization, search indexes, filtering matrices, and a custom checkout flow optimized for high-performance conversions.",
+      technologies: ["React", "Node.js", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],
+      github: "https://github.com/gabrielchibuike/Logs_marketplace",
+      live: "https://nlogs.store",
+      visualType: "nlogs",
     },
   ];
 
@@ -116,18 +130,16 @@ const Projects = () => {
               className="relative pb-4 text-[11px] font-mono uppercase tracking-[0.2em] transition-all duration-300 whitespace-nowrap group"
             >
               <span
-                className={`${
-                  activeCategory === category
-                    ? "text-[#905df8]"
-                    : "text-slate-500 group-hover:text-slate-300"
-                }`}
+                className={`${activeCategory === category
+                  ? "text-[#905df8]"
+                  : "text-slate-500 group-hover:text-slate-300"
+                  }`}
               >
                 {category}
               </span>
               <span
-                className={`absolute bottom-0 left-0 h-[2px] bg-[#905df8] transition-all duration-300 ${
-                  activeCategory === category ? "w-full" : "w-0 group-hover:w-full"
-                }`}
+                className={`absolute bottom-0 left-0 h-[2px] bg-[#905df8] transition-all duration-300 ${activeCategory === category ? "w-full" : "w-0 group-hover:w-full"
+                  }`}
               />
             </button>
           ))}
@@ -164,14 +176,14 @@ const Projects = () => {
                 </p>
 
                 {/* Technical Impact Metric */}
-                <div className="border border-white/5 p-4 bg-white/[0.01]">
+                {/* <div className="border border-white/5 p-4 bg-white/[0.01]">
                   <span className="font-mono text-[9px] uppercase tracking-wider text-slate-500 block mb-1">
                     ENGINEERING_IMPACT
                   </span>
                   <p className="text-sm font-mono text-white tracking-wide">
                     {currentProject.impact}
                   </p>
-                </div>
+                </div> */}
 
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-2 pt-2">
@@ -216,11 +228,10 @@ const Projects = () => {
               <div
                 key={project.id}
                 onClick={() => setActiveProject(index)}
-                className={`text-left p-8 border hover:border-[#905df8]/50 transition-all duration-500 cursor-pointer flex flex-col justify-between group relative overflow-hidden ${
-                  activeProject === index
-                    ? "border-[#905df8] bg-[#905df8]/5"
-                    : "border-white/5 bg-white/[0.005]"
-                }`}
+                className={`text-left p-8 border hover:border-[#905df8]/50 transition-all duration-500 cursor-pointer flex flex-col justify-between group relative overflow-hidden ${activeProject === index
+                  ? "border-[#905df8] bg-[#905df8]/5"
+                  : "border-white/5 bg-white/[0.005]"
+                  }`}
               >
                 {/* Visual active tab dot */}
                 {activeProject === index && (
