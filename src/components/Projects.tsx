@@ -68,6 +68,7 @@ const Projects = () => {
   const projectImages: Record<string, string> = {
     delight: "/Screenshot From 2026-06-06 21-38-28.png",
     lex: "/Screenshot From 2026-06-06 21-32-45.png",
+    nlogs: "/logo.jpeg",
   };
 
   const renderVisualMockup = (type: string) => {
